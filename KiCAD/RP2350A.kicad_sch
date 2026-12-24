@@ -1,5 +1,5 @@
 (kicad_sch
-	(version 20261025)
+	(version 20261130)
 	(generator "eeschema")
 	(generator_version "10.99")
 	(uuid "94683f5c-9cd9-448e-be96-9792537b5cb8")
@@ -19754,10 +19754,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "2d7878f4-5cb4-4b7e-801b-888f8152858d")
 		(property "Reference" "R19"
 			(at 140.97 69.342 0)
@@ -24664,10 +24664,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "baf30d6d-743f-4f83-b421-c95ab3bdb3fa")
 		(property "Reference" "R20"
 			(at 151.638 69.088 0)
