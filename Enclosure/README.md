@@ -51,8 +51,10 @@ The FreeCAD solids are generated from the adjacent parameterised Python files. U
 ```bash
 mkdir -p build Print
 kicad-cli pcb export step --force --subst-models --no-dnp --model-report build/parts.json -o build/board.step ../KiCAD/astra918sdr-felix.kicad_pcb
+# Give sandboxed FreeCAD access to D1's original STEP model.
+python3 -c "import json,shutil; m,=[m for m in json.load(open('build/parts.json'))['models'] if m['ref']=='D1' and m['status']=='included']; shutil.copy(m['resolved_path'], 'build/')"
 env -u DISPLAY -u WAYLAND_DISPLAY QT_QPA_PLATFORM=offscreen /snap/bin/freecad "$PWD/assembly.FCMacro"
 env -u DISPLAY -u WAYLAND_DISPLAY QT_QPA_PLATFORM=offscreen /snap/bin/freecad.cmd -c "exec(open('verify.py').read())"
 ```
 
-The macro exits its own FreeCAD process. Run it in a separate process as shown. Review build/assembly.log and the model report. The verification script checks the reference board revision, including its 215 STEP solids. Recheck all positions before adapting the model to a revised PCB.
+The macro exits its own FreeCAD process. Run it in a separate process as shown. Review build/assembly.log and the model report. If the board STEP contains an open shell for the red PTT LED (D1), the macro uses the original model listed in build/parts.json at the same placement. The verification script checks all 216 board solids and confirms that D1 sits above the green LED (D8) in both assembly files. Recheck all positions before adapting the model to a revised PCB.

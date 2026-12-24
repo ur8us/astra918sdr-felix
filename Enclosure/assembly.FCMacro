@@ -1,5 +1,5 @@
 """Run from Enclosure with FreeCAD. Writes a coloured assembly and independent, oriented print files."""
-import os,sys,traceback
+import json,os,sys,traceback
 sys.path.insert(0,os.getcwd())
 import FreeCAD as App,Part,MeshPart,ImportGui
 from geometry import *
@@ -42,11 +42,33 @@ def export_part(n,s,c):
  m=MeshPart.meshFromShape(Shape=t,LinearDeflection=.035,AngularDeflection=.14,Relative=False)
  note(n,round(s.Volume,2),'mm3',m.CountFacets,'facets; solid',m.isSolid())
  m.write(path('Print/'+n+'.stl'))
+def board_solids(sh):
+ # D1 can arrive as an open shell after the board STEP round trip. Recover
+ # the original part at its exported placement, keeping its lens and leads.
+ parts=sh.Solids
+ anchor=V(20.46,L-70.75,1.595)
+ def at_d1(shape):
+  return (shape.Placement.Base-anchor).Length<.001
+ if any(at_d1(s) and s.isValid() for s in parts):return parts
+ shell,=[s for s in sh.Shells if at_d1(s)]
+ with open('build/parts.json') as f:
+  model,=[m for m in json.load(f)['models'] if m['ref']=='D1' and m['status']=='included']
+ src=model['resolved_path']
+ if not os.path.isfile(src):src=path('build/'+os.path.basename(src)) # FreeCAD snap
+ # Merge coplanar faces at the flange so the next STEP import stays closed.
+ led=validate(Part.read(src).removeSplitter(),'D1')
+ led.Placement=shell.Placement
+ a,b=led.optimalBoundingBox(False),shell.optimalBoundingBox(False)
+ assert (a.Center-b.Center).Length<.001 and abs(a.DiagonalLength-b.DiagonalLength)<.001
+ parts=[s for s in parts if not at_d1(s)]
+ parts.append(led)
+ note('Restored D1 from',src,led.Placement)
+ return parts
 def board(d):
  # Read as placed solids to avoid compound/origin duplication in STEP tree.
  sh=Part.read(path('build/board.step'));sh.translate(V(0,L,0))
  ref=d.addObject('App::DocumentObjectGroup','Reference');ref.Label='PCB  /  fit reference only'
- parts=sh.Solids; pcb=max(parts,key=lambda b:b.BoundBox.XLength)
+ parts=board_solids(sh); pcb=max(parts,key=lambda b:b.BoundBox.XLength)
  assert abs(pcb.BoundBox.YLength-L)<.001 and abs(pcb.BoundBox.XLength-W)<.001
  colors={};out=[obj(d,'Astra918 PCB',pcb,(.055,.34,.235),ref)]
  for i,b in enumerate(parts):
@@ -61,7 +83,7 @@ def board(d):
    if bb.YMin<0 and bb.XMin>24:c=INK;n='AUX'
    if bb.YMax>L and 23<bb.XMin<26:c=INK;n='DC'
    if bb.YMin<0 and 20<bb.XMin<21:
-    c=(.14,.86,.27) if bb.ZMax<6 else (.96,.09,.07);n='Green' if bb.ZMax<6 else 'Red'
+    c=(.14,.86,.27) if bb.ZMax<6 else (.96,.09,.07);n='D8 Green LED' if bb.ZMax<6 else 'D1 Red PTT LED'
    if bb.YMax>L and bb.XMin>34:c=(.79,.58,.23);n='SMA'
   colors.setdefault((n,c),[]).append(b)
  for (n,c),items in colors.items():out.append(obj(d,n,Part.makeCompound(items),c,ref))

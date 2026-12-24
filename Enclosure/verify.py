@@ -22,7 +22,18 @@ for j,n in enumerate(parts):
 pcb=get('Astra918 PCB')
 cc=[s for o in D.getObjectsByLabel('PCB  /  fit reference only')[0].Group for s in o.Shape.Solids]
 print('Board',len(cc),'solids including envelopes',pcb.BoundBox,flush=True)
-assert len(cc)==215
+assert len(cc)==216
+# Check both lenses in the saved document and the exported STEP. A shell
+# without a solid can look present in the model report but disappear on import.
+step=Part.read(os.path.abspath('Felix.step'))
+for name,z,tip in [('D1 Red PTT LED',7.595,-2.4),('D8 Green LED',3.595,-3.02)]:
+ led=validate(get(name),name)
+ probe=V(21.73,tip+.1,z)
+ assert led.isInside(probe,.0001,True),name
+ match,=[s for s in step.Solids if s.BoundBox.isInside(probe) and s.isInside(probe,.0001,True)]
+ assert match.isValid() and abs(match.Volume-led.Volume)<.001,name
+ audit(led,get('Front'),name+' front clearance')
+ print(name,'lens verified in FCStd and STEP',flush=True)
 for x,y in HOLES:
  assert any(hasattr(e.Curve,'Radius') and abs(e.Curve.Radius-1.35)<.0001 and (e.Curve.Location-V(x,y,0)).Length<.001 for e in pcb.Edges)
  for n in ('Base','Shell'):
