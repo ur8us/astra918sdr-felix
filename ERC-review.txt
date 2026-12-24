@@ -1,0 +1,53 @@
+ERC report (2026-11-06T21:21:58, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /CMX918 original/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(54.61 mm, 158.75 mm): Symbol #PWR023 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(143.51 mm, 97.79 mm): Symbol U1 Pin 7 [AVDD, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(147.32 mm, 180.34 mm): Symbol Y2 Pin 1 [1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 185.42 mm): Symbol Y2 Pin 2 [G, Passive, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(154.94 mm, 142.24 mm): Symbol Y1 Pin 4 [Vdd, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(154.94 mm, 180.34 mm): Symbol Y2 Pin 3 [3, Passive, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(207.01 mm, 110.49 mm): Symbol #PWR05 Pin 1 [Power input, Line]
+
+***** Sheet /RP2350A reference/
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(85.09 mm, 45.72 mm): Symbol U1002 Pin 2 [OUT, Power output, Line]
+    @(85.09 mm, 43.18 mm): Symbol U1002 Pin 4 [OUT, Power output, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(231.14 mm, 121.92 mm): Symbol U1001 Pin 46 [VREG_AVDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(234.95 mm, 87.63 mm): Symbol #PWR1016 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.33 mm, 45.085 mm): Symbol #PWR1023 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.33 mm, 44.45 mm): Vertical Wire, length 0.635 mm
+
+ ** ERC messages: 12  Errors 10  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
