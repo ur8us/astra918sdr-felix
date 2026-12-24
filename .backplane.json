@@ -1,3 +1,4 @@
 {
-  "mechShow": ["Enclosure/Felix.step"]
+  "mech": "mech/Felix.step",
+  "mechShow": ["mech/Felix.step"]
 }

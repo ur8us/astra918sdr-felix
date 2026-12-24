@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Base",
+  "source": "Base.step",
+  "qty": 1,
+  "options": {
+    "process": "fdm",
+    "material": "asa",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 20.566314,
+    "area_cm2": 152.120469,
+    "size_x_mm": 91.0,
+    "size_y_mm": 66.0,
+    "size_z_mm": 8.0
+  }
+}

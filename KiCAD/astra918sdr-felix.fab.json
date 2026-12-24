@@ -1,0 +1,16 @@
+{
+  "kind": "pcb",
+  "name": "Astra918 SDR Felix",
+  "source": "astra918sdr-felix.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 50.5,
+    "height_mm": 80,
+    "min_drill_mm": 0.25
+  }
+}

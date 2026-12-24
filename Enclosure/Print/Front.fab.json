@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Front",
+  "source": "Front.step",
+  "qty": 1,
+  "options": {
+    "process": "fdm",
+    "material": "asa",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 3.436734,
+    "area_cm2": 36.999575,
+    "size_x_mm": 59.0,
+    "size_y_mm": 31.65,
+    "size_z_mm": 3.0
+  }
+}
