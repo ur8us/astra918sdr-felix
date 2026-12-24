@@ -1,0 +1,89 @@
+"""Run from Enclosure with FreeCAD. Writes a coloured assembly and independent, oriented print files."""
+import os,sys,traceback
+sys.path.insert(0,os.getcwd())
+import FreeCAD as App,Part,MeshPart,ImportGui
+from geometry import *
+import base,shell,panels,guard,hardware
+log=open('build/assembly.log','w')
+def note(*a):print(*a,file=log,flush=True)
+def path(n):return os.path.abspath(n)
+def obj(doc,label,s,col,group=None):
+ o=doc.addObject('Part::Feature','Component')
+ o.Label=label;o.Shape=s
+ if group:group.addObject(o)
+ v=o.ViewObject;v.ShapeColor=col;v.DisplayMode='Shaded';v.Deviation=.16
+ if label in ['Front','Rear']:
+  colors=[]
+  for face in o.Shape.Faces:
+   b=face.BoundBox
+   relief=(b.YMin<-3.21 if label=='Front' else b.YMax>83.21)
+   c=col
+   if relief:
+    c=ICE if (b.ZMin>14.45 and b.ZMax<20.15) else FIRE
+   colors.append(c)
+  v.DiffuseColor=colors
+ return o
+def save(doc,f):
+ doc.recompute()
+ view=Gui.getDocument(doc.Name).activeView()
+ view.viewAxonometric();view.fitAll()
+ doc.saveAs(path(f+'.FCStd'))
+def export_part(n,s,c):
+ d=App.newDocument(n+'Model')
+ o=obj(d,n,s,c)
+ save(d,'Print/'+n)
+ ImportGui.export([o],path('Print/'+n+'.step'))
+ App.closeDocument(d.Name)
+ t=s.copy()
+ if n=='Shell':t.rotate(V(),V(1,0,0),180)
+ if n in ('Front','Rear'):t.rotate(V(),V(1,0,0),-90 if n=='Front' else 90)
+ b=t.optimalBoundingBox(False)
+ t.translate(V(-b.XMin,-b.YMin,-b.ZMin))
+ m=MeshPart.meshFromShape(Shape=t,LinearDeflection=.035,AngularDeflection=.14,Relative=False)
+ note(n,round(s.Volume,2),'mm3',m.CountFacets,'facets; solid',m.isSolid())
+ m.write(path('Print/'+n+'.stl'))
+def board(d):
+ # Read as placed solids to avoid compound/origin duplication in STEP tree.
+ sh=Part.read(path('build/board.step'));sh.translate(V(0,L,0))
+ ref=d.addObject('App::DocumentObjectGroup','Reference');ref.Label='PCB  /  fit reference only'
+ parts=sh.Solids; pcb=max(parts,key=lambda b:b.BoundBox.XLength)
+ assert abs(pcb.BoundBox.YLength-L)<.001 and abs(pcb.BoundBox.XLength-W)<.001
+ colors={};out=[obj(d,'Astra918 PCB',pcb,(.055,.34,.235),ref)]
+ for i,b in enumerate(parts):
+  if b.isSame(pcb):continue
+  bb=b.optimalBoundingBox(False)
+  n='Components';c=(.25,.27,.295)
+  if not b.isValid():
+   note('Envelope used for invalid STEP solid',i,bb)
+   b=box(bb.XMin,bb.XMax,bb.YMin,bb.YMax,bb.ZMin,bb.ZMax);n='Inductor bounds';c=(.67,.37,.14)
+  elif bb.YMin<-.2 or bb.YMax>L+.2:
+   c=STEEL;n='External connectors'
+   if bb.YMin<0 and bb.XMin>24:c=INK;n='AUX'
+   if bb.YMax>L and 23<bb.XMin<26:c=INK;n='DC'
+   if bb.YMin<0 and 20<bb.XMin<21:
+    c=(.14,.86,.27) if bb.ZMax<6 else (.96,.09,.07);n='Green' if bb.ZMax<6 else 'Red'
+   if bb.YMax>L and bb.XMin>34:c=(.79,.58,.23);n='SMA'
+  colors.setdefault((n,c),[]).append(b)
+ for (n,c),items in colors.items():out.append(obj(d,n,Part.makeCompound(items),c,ref))
+ note(len(parts),'board solids')
+ return out
+try:
+ App.ParamGet('User parameter:BaseApp/Preferences/Mod/Import').SetInt('ImportMode',0)
+ parts=[('Base',base.build(),SLATE),('Shell',shell.build(),GRAPHITE),('Front',panels.build(False),INK),('Rear',panels.build(True),INK),('Guard',guard.build(),FIRE)]
+ for n,s,c in parts:export_part(n,s,c)
+ d=App.newDocument('Felix')
+ printed=d.addObject('App::DocumentObjectGroup','Printed');printed.Label='01   Printed parts'
+ out=[obj(d,n,s,c,printed) for n,s,c in parts]
+ hw=d.addObject('App::DocumentObjectGroup','Hardware');hw.Label='02   Hardware  /  reference'
+ for n,s,c in hardware.hardware():
+  assert s.isValid(),n
+  out.append(obj(d,n,s,c,hw))
+ note('Hardware complete')
+ out+=board(d)
+ d.recompute()
+ save(d,'Felix')
+ note('Saved FCStd')
+ ImportGui.export(out,path('Felix.step'))
+ note('Done')
+except:traceback.print_exc(file=log);log.close();os._exit(1)
+log.close();os._exit(0)
