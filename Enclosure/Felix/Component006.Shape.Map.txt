@@ -1,0 +1,53 @@
+BeginElementMap v1
+12 PostfixCount 3
+Edge
+Face
+Vertex
+
+MapCount 1
+
+ElementMap 1 12 3
+
+Edge
+
+ChildCount 8
+1 0 24 0 0 ;:H,E;:H:5,E 0
+1 24 24 0 0 ;:C1;:H:4,E;:H:b,E 0
+1 48 24 0 0 ;:C2;:H:4,E;:H:b,E 0
+1 72 24 0 0 ;:C3;:H:4,E;:H:b,E 0
+1 96 24 0 0 ;:C4;:H:4,E;:H:b,E 0
+1 120 24 0 0 ;:C5;:H:4,E;:H:b,E 0
+1 144 24 0 0 ;:C6;:H:4,E;:H:b,E 0
+1 168 24 0 0 ;:C7;:H:4,E;:H:b,E 0
+
+NameCount 0
+
+Face
+
+ChildCount 8
+1 0 12 0 0 ;:H,F;:H:5,F 0
+1 12 12 0 0 ;:C1;:H:4,F;:H:b,F 0
+1 24 12 0 0 ;:C2;:H:4,F;:H:b,F 0
+1 36 12 0 0 ;:C3;:H:4,F;:H:b,F 0
+1 48 12 0 0 ;:C4;:H:4,F;:H:b,F 0
+1 60 12 0 0 ;:C5;:H:4,F;:H:b,F 0
+1 72 12 0 0 ;:C6;:H:4,F;:H:b,F 0
+1 84 12 0 0 ;:C7;:H:4,F;:H:b,F 0
+
+NameCount 0
+
+Vertex
+
+ChildCount 8
+1 0 16 0 0 ;:H,V;:H:5,V 0
+1 16 16 0 0 ;:C1;:H:4,V;:H:b,V 0
+1 32 16 0 0 ;:C2;:H:4,V;:H:b,V 0
+1 48 16 0 0 ;:C3;:H:4,V;:H:b,V 0
+1 64 16 0 0 ;:C4;:H:4,V;:H:b,V 0
+1 80 16 0 0 ;:C5;:H:4,V;:H:b,V 0
+1 96 16 0 0 ;:C6;:H:4,V;:H:b,V 0
+1 112 16 0 0 ;:C7;:H:4,V;:H:b,V 0
+
+NameCount 0
+
+EndMap
