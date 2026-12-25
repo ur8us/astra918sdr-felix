@@ -4887,6 +4887,16 @@
 		)
 		(uuid "02d99121-56df-46c8-b2b0-4e8ad1184cb9")
 	)
+	(text "Order 4-layer FR-4, 1.6 mm, 7628 stackup\n0.2104 mm prepreg per side, 1 oz outer / 0.5 oz inner copper"
+		(exclude_from_sim no)
+		(at 238.76 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "26011b75-65bc-4118-b19a-e682f942facb")
+	)
 	(text "9V max."
 		(exclude_from_sim no)
 		(at 134.62 26.924 0)
@@ -6782,7 +6792,7 @@
 			)
 		)
 	)
-	(global_label "UHF_IN"
+	(global_label "VHF_IN"
 		(shape input)
 		(at 219.71 88.9 180)
 		(fields_autoplaced yes)

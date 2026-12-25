@@ -3653,7 +3653,7 @@
 			)
 		)
 	)
-	(global_label "UHF_IN"
+	(global_label "VHF_IN"
 		(shape input)
 		(at 96.52 90.17 180)
 		(fields_autoplaced yes)
