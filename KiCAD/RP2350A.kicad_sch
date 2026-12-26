@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Astra918 SDR Felix")
-		(rev "1")
+		(rev "1.1")
 	)
 	(lib_symbols
 		(symbol "Capacitors | MLCC | M1005/RP-019A1P-0C2GHY_1"
