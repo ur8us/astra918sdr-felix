@@ -13,6 +13,26 @@ CMX918 and RP2350 SDR hardware with an RF transmit preamplifier and a removable,
 | 1 | Original relay connection polarity. |
 | 1.1 | Corrected the electromagnetic relay connection polarity. This is the only circuit change relative to Rev. 1. |
 
+## Hardware status
+
+An experimental PCB has been built and tested with a 5 V supply, powered either through USB or the external power input. The transceiver currently delivers approximately:
+
+| Band | RF output power |
+| --- | --- |
+| 8 m | 1.5 W |
+| 6 m | 1 W |
+| 4 m | 0.7 W |
+
+A few FT8 QSOs have already been completed on 50 MHz.
+
+**TODO:** Improve the output stage for higher efficiency and greater RF output power.
+
+### Assembled board
+
+![Assembled Astra918 SDR Felix prototype PCB](docs/images/felix-board.png)
+
+*Rev. 1 prototype board, with the background removed. [Original photo](docs/images/felix-board-original.png).*
+
 ## Enclosure views
 
 ### Assembled
