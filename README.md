@@ -125,7 +125,7 @@ Use the supplied STL orientations at 100% scale. Start with PETG or ASA, 0.2 lay
 
 The 50.5 × 80 PCB has four 2.70 holes on 44.5 × 74 centres. The mount axes are 3 from each edge. The saved design passed solid and mesh checks, including straight withdrawal envelopes. Closest modelled side clearance at the relieved AUX post is 0.67. The USB body has 0.70 minimum opening clearance. These are nominal CAD results. Printer shrinkage, cable overmoulds and real component tolerances require a physical trial.
 
-The populated KiCad STEP used the alternate model assigned to J9 because the original BNC file was missing. Its opening is 16.3 × 16.6 with clipped corners. Check the real BNC shoulder and bayonet lugs. The optional overlapping J7 was excluded. The alternate transformer model was present. Three invalid coil solids were replaced by bounding boxes for clearance. The J6 label says RX IN because the board silk and net disagree on the band. The fan geometry is illustrative. Cooling performance and RF interference have not been tested.
+The populated KiCad STEP used the alternate model assigned to J9 because the original BNC file was missing. Its opening is 16.3 × 16.6 with clipped corners. Check the real BNC shoulder and bayonet lugs. The optional overlapping J7 was excluded. The alternate transformer model was present. Three invalid coil solids were replaced by bounding boxes for clearance. The J6 enclosure label reads RX IN. The fan geometry is illustrative. Cooling performance and RF interference have not been tested.
 
 
 ## License
