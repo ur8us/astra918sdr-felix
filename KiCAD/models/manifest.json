@@ -1,0 +1,121 @@
+{
+  "source": "KiCad nightly 3D model library installed 2026-12-26",
+  "models": [
+    {
+      "path": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+    },
+    {
+      "path": "Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a"
+    },
+    {
+      "path": "Connector_BarrelJack.3dshapes/BarrelJack_Horizontal.step",
+      "sha256": "53f1b2714ed169b5e314b9b42cc9943303769e29e0debdfb4ef7a0e2c4f369dd"
+    },
+    {
+      "path": "Connector_Coaxial.3dshapes/LEMO-EPL.00.250.NTN.step",
+      "sha256": "0968626989b732678bcd3754daa0693b0389b202a519851b58569d02e1cb0290"
+    },
+    {
+      "path": "Connector_Coaxial.3dshapes/SMA_Molex_73251-2200_Horizontal.step",
+      "sha256": "01454c9a34ffe60535dc58879fc75f1561ec592b83207e03fe01502423c3d515"
+    },
+    {
+      "path": "Connector_IDC.3dshapes/IDC-Header_2x05_P2.54mm_Horizontal.step",
+      "sha256": "63d954c1d32911a1a27e1d037e55add8ca2e24d361d048e67a26d736c5cd4199"
+    },
+    {
+      "path": "Connector_JST.3dshapes/JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.step",
+      "sha256": "8800a66e739fc222ec36495d2d05fd0f79ba9423c3587c7169630591d024f36f"
+    },
+    {
+      "path": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41"
+    },
+    {
+      "path": "Crystal.3dshapes/Crystal_SMD_2016-4Pin_2.0x1.6mm.step",
+      "sha256": "eea7262e5781943394ac3ed4f9d076ea60a9856fdf5911f6ab502d1fcc1b0836"
+    },
+    {
+      "path": "Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+      "sha256": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22"
+    },
+    {
+      "path": "Diode_SMD.3dshapes/D_MiniMELF.step",
+      "sha256": "bab3a3356a14efb0438caca9adf53472dea34425715606e933f092f87f73f650"
+    },
+    {
+      "path": "Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+      "sha256": "b0136ad7160588d2f5dac8c85da84a35646db656b5bc54bbb873b6b548eedbb3"
+    },
+    {
+      "path": "Inductor_SMD.3dshapes/L_Coilcraft_2222SQ-111.step",
+      "sha256": "f7169a9e2a2d39b74f215616f624643fe03777051e72979374d535e9553ab6c7"
+    },
+    {
+      "path": "Inductor_SMD.3dshapes/L_Murata_DFE201610P.step",
+      "sha256": "0829341686f236e20609ac5135af9e13e03950a3b8eacf3588f502bb45483e97"
+    },
+    {
+      "path": "LED_THT.3dshapes/LED_D3.0mm_Horizontal_O1.27mm_Z2.0mm_IRGrey.step",
+      "sha256": "5dbf5406d19dff66c5b348d18af795c0d009a846ceb24fd45dde1b64026bfdf2"
+    },
+    {
+      "path": "LED_THT.3dshapes/LED_D3.0mm_Horizontal_O6.35mm_Z6.0mm.step",
+      "sha256": "884e56817ccf189267b3b8290df88cdb39df63fb3753594fea1943cb64c02e0f"
+    },
+    {
+      "path": "Package_DFN_QFN.3dshapes/QFN-32-1EP_4x4mm_P0.4mm_EP2.9x2.9mm.step",
+      "sha256": "7b482a511cdf2cf875c31931f9fea7f745b8dac2ea6203531cd6604f40a290cb"
+    },
+    {
+      "path": "Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
+      "sha256": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a"
+    },
+    {
+      "path": "Package_SO.3dshapes/SSO-8_6.8x5.9mm_P1.27mm_Clearance7mm.step",
+      "sha256": "575aacb820e2fc0e7d4df458035e8addd92e50426e5aba319eb3ee5684195423"
+    },
+    {
+      "path": "Package_SON.3dshapes/Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm.step",
+      "sha256": "a661d4f73911602c49ec0dbe79117eabfd4084bafc87c10d9a35acb96c4cf253"
+    },
+    {
+      "path": "Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "sha256": "77ad6dbacc493cb619c728f26d2ddcf461eb0feb6b977b47d01d51e67016f654"
+    },
+    {
+      "path": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7"
+    },
+    {
+      "path": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0"
+    },
+    {
+      "path": "Package_TO_SOT_SMD.3dshapes/SOT-89-3.step",
+      "sha256": "844c0bb504d0c383535d9845c6376fe7a4053241a2ede8d8ef694df3fcfc37c8"
+    },
+    {
+      "path": "Potentiometer_SMD.3dshapes/Potentiometer_Bourns_3314G_Vertical.step",
+      "sha256": "083bb736e1805f5d01eebddf02e6df5e3135eacf3d5d6d07aa25510203af4b00"
+    },
+    {
+      "path": "Relay_THT.3dshapes/Relay_DPDT_Omron_G6K-2P-Y.step",
+      "sha256": "03437264d5d3ca3be7e03560b11ad93f5151e1217c3e72069c7ffc3ee036a65f"
+    },
+    {
+      "path": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "path": "Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+      "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc"
+    }
+  ]
+}
