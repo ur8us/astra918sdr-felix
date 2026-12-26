@@ -1,4 +1,7 @@
 {
-  "mech": "mech/Felix.step",
-  "mechShow": ["mech/Felix.step"]
+  "mech": "Enclosure/Felix.step",
+  "mechShow": [
+    "Enclosure/Felix.step"
+  ],
+  "project": "KiCAD/astra918sdr-felix.kicad_pro"
 }

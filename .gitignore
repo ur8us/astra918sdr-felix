@@ -16,3 +16,10 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Local tooling and generated scratch
+.backplane/
+Enclosure/Felix/
+KiCAD/Gerbers/
+*.FCStd1
+*.FCBak

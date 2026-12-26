@@ -24,6 +24,8 @@ def obj(doc,label,s,col,group=None):
   v.DiffuseColor=colors
  return o
 def save(doc,f):
+  doc.License="MIT"
+  doc.LicenseURL="https://opensource.org/license/mit"
  doc.recompute()
  view=Gui.getDocument(doc.Name).activeView()
  view.viewAxonometric();view.fitAll()

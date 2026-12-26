@@ -57,7 +57,7 @@ def cut(s,items):
  return s.cut(items).removeSplitter() if items else s
 def glyphs(s,x,y,h,mw,z,Z,italic=False):
  font='DejaVuSans-Bold'+('Oblique' if italic else '')+'.ttf'
- path=os.environ.get('FELIX_FONT_DIR','/usr/share/fonts/truetype/dejavu/')
+ path=os.environ.get('FELIX_FONT_DIR',os.path.join(os.path.dirname(__file__),'fonts')+os.sep)
  groups=Part.makeWireString(s,path,font,h,.14)
  faces=[Part.makeFace(g,'Part::FaceMakerBullseye') for g in groups if g]
  b=Part.makeCompound(faces).BoundBox
