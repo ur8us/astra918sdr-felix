@@ -20,6 +20,19 @@ def run(args, cwd=ROOT, env=None):
 
 def environment():
     env = os.environ.copy()
+    candidates = [Path(env['FELIX_KICAD_LIBRARY_DIR'])] if env.get('FELIX_KICAD_LIBRARY_DIR') else []
+    for key in ('KICAD11_SYMBOL_DIR', 'KICAD10_SYMBOL_DIR'):
+        if env.get(key):
+            candidates.append(Path(env[key]).parent)
+    candidates += [Path('/usr/share/kicad-nightly'), Path('/usr/share/kicad'),
+                   Path('/Applications/KiCad/KiCad.app/Contents/SharedSupport')]
+    candidates += sorted(Path(env.get('ProgramFiles', 'C:/Program Files')).glob('KiCad/*/share/kicad'), reverse=True)
+    library_root = next((p for p in candidates if (p / 'symbols/Device.kicad_sym').is_file()
+                         and (p / 'footprints').is_dir()), None)
+    if library_root is None:
+        raise RuntimeError('Set FELIX_KICAD_LIBRARY_DIR to the installed directory containing symbols/ and footprints/.')
+    env['KICAD10_SYMBOL_DIR'] = str(library_root / 'symbols')
+    env['KICAD10_FOOTPRINT_DIR'] = str(library_root / 'footprints')
     # KiCad keeps versioned model variable names in old designs. Resolve all
     # versions used by this board to the same shipped, checksum-listed models.
     for version in (7, 9, 10, 11):

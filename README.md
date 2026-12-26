@@ -39,6 +39,8 @@ CMX918 and RP2350 SDR hardware with an RF transmit preamplifier and a removable,
 
 Use Python 3.10+ and KiCad **10.99 nightly** with its standard symbol and footprint libraries installed. The export workflow was prepared with **10.99.0-bp.17.3**; older stable releases may not read these files. The model-report option used below requires the Backplane KiCad runtime. On first KiCad launch, initialize the default global symbol and footprint tables. Project tables use project-relative paths for custom libraries and KiCad path variables for installed standard libraries.
 
+The launcher detects standard library installations on Linux, Windows and macOS. For a custom installation, set `FELIX_KICAD_LIBRARY_DIR` to the directory containing `symbols/` and `footprints/`.
+
 Open the project through the launcher to resolve the board's legacy versioned 3D-model variables to the bundled models:
 
 ```sh
