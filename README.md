@@ -6,6 +6,18 @@ CMX918 and RP2350 SDR hardware with an RF transmit preamplifier and a removable,
 
 [Project discussion on EEVblog](https://www.eevblog.com/forum/rf-microwave/astra918-cmx918rp2350-based-receiver-0-07-to-130-mhz/) · [Firmware: ur8us/astra918sdr](https://github.com/ur8us/astra918sdr)
 
+## Description
+
+Felix is an all-band HF plus 40, 50 and 70 MHz QRP transceiver that can operate from USB power or an external 5–7.5 V power source. It was designed with FT8 in mind, but SSB and more complex modes, such as OFDM DRM mode B, also appear achievable through software synthesis.
+
+The universal [Astra918 firmware](https://github.com/ur8us/astra918sdr) provides virtual USB audio input and output interfaces for programs such as WSJT-X, together with a Kenwood-style virtual serial CAT port for radio control. A nominally 120 kHz-wide receiver I/Q stream (120 kS/s complex samples) allows programs such as SDR++ and SDR Console to monitor a wider spectrum.
+
+Related software on GitHub:
+
+- [Astra918 GUI controller](https://github.com/ur8us/astra918sdr-gui)
+- [Astra918 source module for SDR++](https://github.com/ur8us/astra918sdr-sdrpp)
+- [Astra918 source module and Linux/Wine bridge for SDR Console](https://github.com/ur8us/sdr-console-wine#astra918-over-usb)
+
 ## Revision history
 
 | Revision | Change |
