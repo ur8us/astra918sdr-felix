@@ -44,7 +44,7 @@ def main():
     if a.action == 'pdf':
         out = ROOT / 'docs/astra918sdr-felix-schematic.pdf'
         out.parent.mkdir(exist_ok=True)
-        run([a.kicad_cli, 'sch', 'export', 'pdf', '--black-and-white',
+        run([a.kicad_cli, 'sch', 'export', 'pdf',
              '--no-background-color', '--exclude-pdf-property-popups',
              '-o', out, SCHEMATIC], env=env)
         return

@@ -4,6 +4,8 @@ CMX918 and RP2350 SDR hardware with an RF transmit preamplifier and a removable,
 
 **Revision 1.1** · [Schematic PDF](docs/astra918sdr-felix-schematic.pdf) · [KiCad project](KiCAD/astra918sdr-felix.kicad_pro) · [Print files](Enclosure/Print/) · [MIT license](LICENSE)
 
+[Project discussion on EEVblog](https://www.eevblog.com/forum/rf-microwave/astra918-cmx918rp2350-based-receiver-0-07-to-130-mhz/) · [Firmware: ur8us/astra918sdr](https://github.com/ur8us/astra918sdr)
+
 > Development hardware. Review the power architecture, interfaces and electrical checks before building. The PDF documents the current design; it is not a manufacturing approval. Gerber outputs are intentionally omitted.
 
 ## Revision history
@@ -55,7 +57,7 @@ The bundled stock models have checksums in [the model manifest](KiCAD/models/man
 python scripts/felix.py pdf
 ```
 
-This exports every sheet in black on white, preserves vector lines and hierarchical links, and updates the PDF linked above. Dense source labels and existing schematic overlaps remain design-review items; zoom the vector PDF when inspecting them.
+This exports every sheet in color on white, preserves vector lines and hierarchical links, and updates the PDF linked above. Dense source labels and existing schematic overlaps remain design-review items; zoom the vector PDF when inspecting them.
 
 ### Enclosure regeneration
 
