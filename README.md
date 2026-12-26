@@ -10,6 +10,8 @@ CMX918 and RP2350 SDR hardware with an RF transmit preamplifier and a removable,
 
 Felix is an all-band HF plus 40, 50 and 70 MHz QRP transceiver that can operate from USB power or an external 5–7.5 V power source. It was designed with FT8 in mind, but SSB and more complex modes, such as OFDM DRM mode B, also appear achievable through software synthesis.
 
+Felix uses a stable 38.4 MHz temperature-compensated crystal oscillator (TCXO, Y2). J9 is the main BNC antenna connector for transmit and receive, while J6 is a separate SMA receiver input. The 10-pin AUX connector J8 (2×5, 2.54 mm pitch) also exposes balanced (symmetrical) LF/MF receiver antenna inputs.
+
 The universal [Astra918 firmware](https://github.com/ur8us/astra918sdr) provides virtual USB audio input and output interfaces for programs such as WSJT-X, together with a Kenwood-style virtual serial CAT port for radio control. A nominally 120 kHz-wide receiver I/Q stream (120 kS/s complex samples) allows programs such as SDR++ and SDR Console to monitor a wider spectrum.
 
 Related software on GitHub:
@@ -17,6 +19,25 @@ Related software on GitHub:
 - [Astra918 GUI controller](https://github.com/ur8us/astra918sdr-gui)
 - [Astra918 source module for SDR++](https://github.com/ur8us/astra918sdr-sdrpp)
 - [Astra918 source module and Linux/Wine bridge for SDR Console](https://github.com/ur8us/sdr-console-wine#astra918-over-usb)
+
+### AUX connector J8 pinout
+
+Pin numbers below follow the schematic and PCB pad numbering, not a view into the mating cable connector. Pin 1 is identified by the rectangular PCB pad.
+
+| Pin | Signal | Connection / function |
+| --- | --- | --- |
+| 1 | PTT_ACTIVE_HIGH | Active-high PTT output, through FB8 |
+| 2 | CBN | CMX918 CBN terminal (U2 pin 3) |
+| 3 | PTT_ACTIVE_LOW | Active-low PTT output, through FB9 |
+| 4 | LF_MF_INN | Negative input of the balanced LF/MF antenna pair |
+| 5 | GND | Ground |
+| 6 | GND | Ground |
+| 7 | PTT_OC | Open-drain PTT output from Q5, through FB10 |
+| 8 | LF_MF_INP | Positive input of the balanced LF/MF antenna pair |
+| 9 | +5V_USB | USB power rail, through FB11 |
+| 10 | CBP | CMX918 CBP terminal (U2 pin 1) |
+
+The balanced LF/MF antenna connects between pins **4 and 8**. Pins 2 and 10 expose the separate CBN/CBP terminals.
 
 ## Revision history
 
@@ -42,8 +63,6 @@ A few FT8 QSOs have already been completed on 50 MHz.
 ### Assembled board
 
 ![Assembled Astra918 SDR Felix prototype PCB](docs/images/felix-board.png)
-
-*Rev. 1 prototype board, with the background removed. [Original photo](docs/images/felix-board-original.png).*
 
 ## Enclosure views
 
