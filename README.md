@@ -61,18 +61,23 @@ A few FT8 QSOs have already been completed on 50 MHz.
 
 Pin numbers below follow the schematic and PCB pad numbering, not a view into the mating cable connector. Pin 1 is identified by the rectangular PCB pad.
 
-| Pin | Signal | Connection / function |
+| Pin | Signal | Function |
 | --- | --- | --- |
-| 1 | PTT_ACTIVE_HIGH | Active-high PTT output, through FB8 |
-| 3 | PTT_ACTIVE_LOW | Active-low PTT output, through FB9 |
+| 1 | PTT_ACTIVE_HIGH | Active-high PTT |
+| 3 | PTT_ACTIVE_LOW | Active-low PTT |
 | 5 | GND | Ground |
-| 7 | PTT_OC | Open-drain PTT output from Q5, through FB10 |
-| 9 | +5V_USB | USB power rail, through FB11 |
-| 2 | CBN | CMX918 CBN terminal (U2 pin 3) |
-| 4 | LF_MF_INN | Negative input of the balanced LF/MF antenna pair |
+| 7 | PTT_OC | Open-drain PTT |
+| 9 | +5V_USB | USB power |
+
+---
+
+| Pin | Signal | Function |
+| --- | --- | --- |
+| 2 | CBN | CMX918 CBN |
+| 4 | LF_MF_INN | Balanced LF/MF input − |
 | 6 | GND | Ground |
-| 8 | LF_MF_INP | Positive input of the balanced LF/MF antenna pair |
-| 10 | CBP | CMX918 CBP terminal (U2 pin 1) |
+| 8 | LF_MF_INP | Balanced LF/MF input + |
+| 10 | CBP | CMX918 CBP |
 
 The balanced LF/MF antenna connects between pins **4 and 8**. Pins 2 and 10 expose the separate CBN/CBP terminals.
 
