@@ -22,25 +22,6 @@ Related software on GitHub:
 - [Astra918 source module for SDR++](https://github.com/ur8us/astra918sdr-sdrpp)
 - [Astra918 source module and Linux/Wine bridge for SDR Console](https://github.com/ur8us/sdr-console-wine#astra918-over-usb)
 
-### AUX connector J8 pinout
-
-Pin numbers below follow the schematic and PCB pad numbering, not a view into the mating cable connector. Pin 1 is identified by the rectangular PCB pad.
-
-| Pin | Signal | Connection / function |
-| --- | --- | --- |
-| 1 | PTT_ACTIVE_HIGH | Active-high PTT output, through FB8 |
-| 2 | CBN | CMX918 CBN terminal (U2 pin 3) |
-| 3 | PTT_ACTIVE_LOW | Active-low PTT output, through FB9 |
-| 4 | LF_MF_INN | Negative input of the balanced LF/MF antenna pair |
-| 5 | GND | Ground |
-| 6 | GND | Ground |
-| 7 | PTT_OC | Open-drain PTT output from Q5, through FB10 |
-| 8 | LF_MF_INP | Positive input of the balanced LF/MF antenna pair |
-| 9 | +5V_USB | USB power rail, through FB11 |
-| 10 | CBP | CMX918 CBP terminal (U2 pin 1) |
-
-The balanced LF/MF antenna connects between pins **4 and 8**. Pins 2 and 10 expose the separate CBN/CBP terminals.
-
 ## Revision history
 
 | Revision | Change |
@@ -111,6 +92,25 @@ python scripts/felix.py pdf
 ```
 
 This exports every sheet in color on white, preserves vector lines and hierarchical links, and updates the PDF linked above. Dense source labels and existing schematic overlaps remain design-review items; zoom the vector PDF when inspecting them.
+
+### AUX connector J8 pinout
+
+Pin numbers below follow the schematic and PCB pad numbering, not a view into the mating cable connector. Pin 1 is identified by the rectangular PCB pad.
+
+| Pin | Signal | Connection / function |
+| --- | --- | --- |
+| 1 | PTT_ACTIVE_HIGH | Active-high PTT output, through FB8 |
+| 2 | CBN | CMX918 CBN terminal (U2 pin 3) |
+| 3 | PTT_ACTIVE_LOW | Active-low PTT output, through FB9 |
+| 4 | LF_MF_INN | Negative input of the balanced LF/MF antenna pair |
+| 5 | GND | Ground |
+| 6 | GND | Ground |
+| 7 | PTT_OC | Open-drain PTT output from Q5, through FB10 |
+| 8 | LF_MF_INP | Positive input of the balanced LF/MF antenna pair |
+| 9 | +5V_USB | USB power rail, through FB11 |
+| 10 | CBP | CMX918 CBP terminal (U2 pin 1) |
+
+The balanced LF/MF antenna connects between pins **4 and 8**. Pins 2 and 10 expose the separate CBN/CBP terminals.
 
 ## Hardware
 
