@@ -12,6 +12,8 @@ Felix is an all-band HF plus 40, 50 and 70 MHz QRP transceiver that can operate 
 
 Felix uses a stable 38.4 MHz temperature-compensated crystal oscillator (TCXO, Y2). J9 is the main BNC antenna connector for transmit and receive, while J6 is a separate SMA receiver input. The 10-pin AUX connector J8 (2×5, 2.54 mm pitch) also exposes balanced (symmetrical) LF/MF receiver antenna inputs.
 
+The current output filter is optimized for the 40, 50 and 70 MHz bands. For operation at lower frequencies, use a suitable external output filter or recalculate the internal filter component values for the intended bands.
+
 The universal [Astra918 firmware](https://github.com/ur8us/astra918sdr) provides virtual USB audio input and output interfaces for programs such as WSJT-X, together with a Kenwood-style virtual serial CAT port for radio control. A nominally 120 kHz-wide receiver I/Q stream (120 kS/s complex samples) allows programs such as SDR++ and SDR Console to monitor a wider spectrum.
 
 Related software on GitHub:
