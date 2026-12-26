@@ -6,8 +6,6 @@ CMX918 and RP2350 SDR hardware with an RF transmit preamplifier and a removable,
 
 [Project discussion on EEVblog](https://www.eevblog.com/forum/rf-microwave/astra918-cmx918rp2350-based-receiver-0-07-to-130-mhz/) · [Firmware: ur8us/astra918sdr](https://github.com/ur8us/astra918sdr)
 
-> Development hardware. Review the power architecture, interfaces and electrical checks before building. The PDF documents the current design; it is not a manufacturing approval. Gerber outputs are intentionally omitted.
-
 ## Revision history
 
 | Revision | Change |
@@ -39,7 +37,7 @@ CMX918 and RP2350 SDR hardware with an RF transmit preamplifier and a removable,
 
 ## Open and reproduce
 
-Use Python 3.10+ and KiCad **10.99 nightly** with its standard symbol and footprint libraries installed. The export workflow was prepared with **10.99.0-bp.17.3**; older stable releases may not read these files. The model-report option used below requires the Backplane KiCad runtime. On first KiCad launch, initialize the default global symbol and footprint tables. Project tables contain only the supplied custom libraries and use project-relative paths.
+Use Python 3.10+ and KiCad **10.99 nightly** with its standard symbol and footprint libraries installed. The export workflow was prepared with **10.99.0-bp.17.3**; older stable releases may not read these files. The model-report option used below requires the Backplane KiCad runtime. On first KiCad launch, initialize the default global symbol and footprint tables. Project tables use project-relative paths for custom libraries and KiCad path variables for installed standard libraries.
 
 Open the project through the launcher to resolve the board's legacy versioned 3D-model variables to the bundled models:
 
@@ -47,7 +45,7 @@ Open the project through the launcher to resolve the board's legacy versioned 3D
 python scripts/felix.py open
 ```
 
-If KiCad is not on PATH, pass `--kicad` with its executable path. Close an existing KiCad manager process before launching so the new process receives the model paths. Alternatively, in KiCad's Configure Paths set `KICAD10_3DMODEL_DIR` and `KICAD9_3DMODEL_DIR` to the absolute path of this checkout's `KiCAD/models` directory. No machine-specific paths are stored in the repository's library tables.
+If KiCad is not on PATH, pass `--kicad` with its executable path. Close an existing KiCad manager process before launching so the new process receives the model paths. Alternatively, in KiCad's Configure Paths set `KICAD10_3DMODEL_DIR` and `KICAD9_3DMODEL_DIR` to the absolute path of this checkout's `KiCAD/models` directory. No machine-specific paths are stored in the repository's library tables. If using a newer KiCad major version, define `KICAD10_SYMBOL_DIR` and `KICAD10_FOOTPRINT_DIR` to point to that installation's standard symbols and footprints.
 
 The bundled stock models have checksums in [the model manifest](KiCAD/models/manifest.json). J9 uses the already-assigned LEMO model as an approximate BNC envelope; TR1 uses the supplied `transformer2.step`. The old unavailable BNC and transformer candidate paths remain in the board's metadata, but are not required for the selected export. These proxies are not proof of fit. Archived reference-library datasheet links may point to upstream machines; see the attribution notes.
 
