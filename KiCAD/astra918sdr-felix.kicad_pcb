@@ -2987,6 +2987,12 @@
 		(path "/96004354-ec50-4841-bb42-928d1335bfb9/554acc4f-b23a-45d3-97b3-172eb748d177")
 		(sheetname "/CMX918/")
 		(sheetfile "CMX918.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4274,6 +4280,12 @@
 		(path "/9875f92b-cd10-46a0-8827-3425c2f6e9da/faa34f2c-6f2b-4c30-ab25-89c1df6545be")
 		(sheetname "/RP2350A/")
 		(sheetfile "RP2350A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4592,6 +4604,12 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/32ebae42-72e8-45b2-81d7-3e4270448c51")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9808,6 +9826,12 @@
 		(path "/9875f92b-cd10-46a0-8827-3425c2f6e9da/746c319a-24ae-46eb-911c-1bbe4dab77ec")
 		(sheetname "/RP2350A/")
 		(sheetfile "RP2350A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10126,6 +10150,12 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/9f6c6209-1fb9-40f0-838d-02313aac93e0")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18496,6 +18526,12 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/1d97c4b5-3089-4021-9386-1ce3c931a830")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26593,6 +26629,12 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/2b606a91-85bd-468f-8915-350cb3678069")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27397,6 +27439,12 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/9b18908d-e7b5-4d80-9cbc-f9b0778816f8")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27553,6 +27601,12 @@
 		(path "/96004354-ec50-4841-bb42-928d1335bfb9/7e121da0-5151-48db-82a1-dcf7c830c41c")
 		(sheetname "/CMX918/")
 		(sheetfile "CMX918.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27709,6 +27763,12 @@
 		(path "/96004354-ec50-4841-bb42-928d1335bfb9/5cdcfbeb-bb6a-4612-8d00-72260fbae8bf")
 		(sheetname "/CMX918/")
 		(sheetfile "CMX918.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29722,6 +29782,12 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/0570d816-0ea0-486f-8197-09a7ac47ae18")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
