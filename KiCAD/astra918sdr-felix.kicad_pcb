@@ -2938,7 +2938,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 0.2875 -2.85 90)
 			(layer "F.Fab")
 			(uuid "504aacf4-28f6-4b1f-bad7-52a10fc955c9")
@@ -2987,12 +2987,6 @@
 		(path "/96004354-ec50-4841-bb42-928d1335bfb9/554acc4f-b23a-45d3-97b3-172eb748d177")
 		(sheetname "/CMX918/")
 		(sheetfile "CMX918.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4231,7 +4225,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 0.05 -3.65 180)
 			(layer "F.Fab")
 			(uuid "68394b1c-7190-4432-8690-e259585bf28a")
@@ -4280,12 +4274,6 @@
 		(path "/9875f92b-cd10-46a0-8827-3425c2f6e9da/faa34f2c-6f2b-4c30-ab25-89c1df6545be")
 		(sheetname "/RP2350A/")
 		(sheetfile "RP2350A.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4555,7 +4543,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 4.2125 0.1 0)
 			(layer "F.Fab")
 			(uuid "406d8e1a-03ff-4ad3-a468-2bd60c5ab7de")
@@ -4604,12 +4592,6 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/32ebae42-72e8-45b2-81d7-3e4270448c51")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9777,7 +9759,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at -4.349999 2.075 180)
 			(layer "F.Fab")
 			(uuid "66c6bb7e-2047-4607-a467-574145fbb8be")
@@ -9826,12 +9808,6 @@
 		(path "/9875f92b-cd10-46a0-8827-3425c2f6e9da/746c319a-24ae-46eb-911c-1bbe4dab77ec")
 		(sheetname "/RP2350A/")
 		(sheetfile "RP2350A.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10101,7 +10077,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 4.35 0.05 90)
 			(layer "F.Fab")
 			(uuid "5bd9651d-2228-45f8-98f9-d292c817bc3c")
@@ -10150,12 +10126,6 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/9f6c6209-1fb9-40f0-838d-02313aac93e0")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18477,7 +18447,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 4.1375 -0.1 90)
 			(layer "F.Fab")
 			(uuid "5a470876-6808-4e45-83e6-2dda21a38202")
@@ -18526,12 +18496,6 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/1d97c4b5-3089-4021-9386-1ce3c931a830")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26580,7 +26544,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 4.1 -0.28 90)
 			(layer "F.Fab")
 			(uuid "cf4a0523-2ffa-473b-a312-7c91a6c0da0f")
@@ -26629,12 +26593,6 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/2b606a91-85bd-468f-8915-350cb3678069")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27390,7 +27348,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at -4.4 0.05 90)
 			(layer "F.Fab")
 			(uuid "ac1d7663-f05b-4768-a2b3-4b7fa021b6a7")
@@ -27439,12 +27397,6 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/9b18908d-e7b5-4d80-9cbc-f9b0778816f8")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27552,7 +27504,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at -3.7625 0.95 90)
 			(layer "F.Fab")
 			(uuid "93893ae0-4fca-4fb7-8b13-e6560bfaa1f3")
@@ -27601,12 +27553,6 @@
 		(path "/96004354-ec50-4841-bb42-928d1335bfb9/7e121da0-5151-48db-82a1-dcf7c830c41c")
 		(sheetname "/CMX918/")
 		(sheetfile "CMX918.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27714,7 +27660,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 0.05 -3.6 90)
 			(layer "F.Fab")
 			(uuid "ff973e7b-8155-4e66-817c-70515fd3a05a")
@@ -27763,12 +27709,6 @@
 		(path "/96004354-ec50-4841-bb42-928d1335bfb9/5cdcfbeb-bb6a-4612-8d00-72260fbae8bf")
 		(sheetname "/CMX918/")
 		(sheetfile "CMX918.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29733,7 +29673,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 4 -0.45 90)
 			(layer "F.Fab")
 			(uuid "31050647-cdd4-42cd-8aaa-7c75f7c27213")
@@ -29782,12 +29722,6 @@
 		(path "/fe52a607-ad2b-4e86-930d-77781df500af/0570d816-0ea0-486f-8197-09a7ac47ae18")
 		(sheetname "/TX Preamp/")
 		(sheetfile "TX_Preamp.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
