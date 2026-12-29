@@ -7291,7 +7291,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 211.074 133.096 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7855,7 +7855,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 211.074 111.506 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8260,7 +8260,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 211.074 122.936 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8599,7 +8599,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 118.11 46.736 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12454,7 +12454,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 235.712 140.716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12809,7 +12809,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 112.9919 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)

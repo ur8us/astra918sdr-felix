@@ -22468,7 +22468,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 264.1219 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26204,7 +26204,7 @@
 				)
 			)
 		)
-		(property "Value" "FB 600R"
+		(property "Value" "FB 100R"
 			(at 85.725 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
